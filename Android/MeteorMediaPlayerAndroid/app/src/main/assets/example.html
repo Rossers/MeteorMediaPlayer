@@ -1,0 +1,30 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width">
+        
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script type="text/javascript">
+        
+        if (this.navigationHandler==null) {
+            this.navigationHandler = {
+                clicked: function() {
+                    $('#navDiv').html(new Date());
+                }
+            };
+        }
+    
+        $(document).ready(function() {
+            $('#navDiv').click( function() { navigationHandler.clicked(); } );
+         });
+         
+    </script>
+        
+</head>
+
+<body>
+<h1>Hello VFS PG09, you are the best!</h1>
+<div id="navDiv">
+    navigation - click me
+</div>
+</body>
+</html>

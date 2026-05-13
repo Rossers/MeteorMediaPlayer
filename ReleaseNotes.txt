@@ -1,0 +1,43 @@
+Name: Ross Metcalf
+Date: 20170915
+Email: pg09ross@vfs.com
+Class: T6 - Mobile Web & Hybrid
+Assignment: A1 = HTML5 Media Player/Server
+
+Project Name: Meteor Media Player
+
+=========================================
+Location in Source Control:
+=========================================
+
+//VFS_Depot/Programming/PG09/pg09ross/MeteorMediaPlayer/
+
+=========================================
+Operation Caveats:
+=========================================
+
+Example URLs
+standard browser = https://pgwm.vfs.local.dev/~pg09ross/MediaPlayer/
+webview for mobile = http://pg201.vfs.local/MediaPlayer/
+
+The user name and folder location will be different and need to be adjusted to work correctly.
+For the mobile apps to work, the project will need to be added to the htdocs folder of the xampp
+folder, and each of the mobile apps will need to have their address location changed according to
+which computer they are being used on.
+
+=========================================
+User Interface:
+=========================================
+
+Playlist controls are at the top. 
+	Down Arrow = Lower volume.
+	Circle-forwardslash= Mute volume.
+	Up Arrow = Increase volume.
+	Criss-crossed Arrows = Randomize playlist order.
+
+Track controls are near each track.
+	Arrow = Play/Resume.
+	Two vertical lines = Pause.
+	Curved Arrow = Loop/Unloop arrow.
+
+The currently active track is framed in orange. Inactive tracks are framed in dashed gray.

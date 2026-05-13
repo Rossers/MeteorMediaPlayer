@@ -1,0 +1,173 @@
+/** style.css for Meteor Media Player.
+ * @copyright: (C) 2017 Ross Metcalf in cooperation with Vancouver Film School. All Rights Reserved.
+ * @author: Ross Metcalf {@link mailto:pg09ross@vfs.com}
+ * @version: 1.0.0
+ * @summary: Stylesheet for media player. Template from Scott Henshaw.
+ */
+
+body {
+  background-color: white;
+  font-family: Helvetica, Arial;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+  width: 98%;
+}
+
+.center {
+  align-self: center;
+}
+
+.title {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 2em;
+}
+
+.list-item {
+  font-size: 20px;
+  font-style: italic;
+  position: relative;
+  padding: 0.5%;
+}
+
+.bar {
+  display: inline-flex;
+}
+
+.container {
+  border-style: groove;
+  border-color: black;
+  border-width: 4px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+}
+
+.active {
+  border-color: orange;
+  border-style: solid;
+}
+
+.inactive {
+  border-color: gray;
+  border-style: dashed;
+}
+
+#page-title {
+  font-size: 24px;
+}
+
+/* - - - - Media Query - - - - */
+
+/*TODO: Add resolution-specific layout rules. */
+@media
+(-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+  #app-frame {
+    width: 98%;
+    margin: 0 auto;
+  }
+}
+
+/* 1.25 dpr */
+@media
+(-webkit-min-device-pixel-ratio: 1.25),
+(min-resolution: 120dpi){
+  #app-frame {
+    width: 100%;
+    margin: 0 auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+/* 1.3 dpr
+@media
+(-webkit-min-device-pixel-ratio: 1.3),
+(min-resolution: 124.8dpi){
+    /* Retina-specific stuff here
+}
+
+/* 1.5 dpr
+@media
+(-webkit-min-device-pixel-ratio: 1.5),
+(min-resolution: 144dpi){
+    /* Retina-specific stuff here
+}
+
+/* - - - - Button Icons - - - - */
+.randomize {
+  background-image: url("../images/icons/RandomBlack.png");
+}
+
+.random {
+  background-image: url("../images/icons/RandomGreen.png");
+}
+
+.lower {
+    background-image: url("../images/icons/DownBlack.png");
+}
+
+.lowering {
+  background-image: url("../images/icons/DownGreen.png");
+}
+
+.mute {
+    background-image: url("../images/icons/NoBlack.png");
+}
+
+.muted {
+  background-image: url("../images/icons/NoGreen.png");
+}
+
+.raise {
+    background-image: url("../images/icons/UpBlack.png");
+}
+
+.raising {
+  background-image: url("../images/icons/UpGreen.png");
+}
+
+.play {
+  background-image: url("../images/icons/PlayBlack.png");
+}
+
+.playing {
+    background-image: url("../images/icons/PlayGreen.png");
+}
+
+.pause {
+  background-image: url("../images/icons/PauseBlack.png");
+}
+
+.paused {
+  background-image: url("../images/icons/PauseGreen.png");
+}
+
+.loop {
+  background-image: url("../images/icons/LoopBlack.png");
+}
+
+.looping {
+  background-image: url("../images/icons/LoopGreen.png");
+}
+
+.meteorClosed {
+  background-image: url("../images/icons/MeteorBlack.png");
+}
+
+.meteorOpened {
+  background-image: url("../images/icons/MeteorOrange.png");
+}
+
+/* .flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} */
